@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <title>TechStart Digital Classes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Logo B: Icon left, text right (horizontal header) -->
+<a href="/" class="techstart-logo" style="gap:12px; text-decoration:none; align-items:center;">
+  <!-- icon -->
+  <svg class="ts-icon" width="54" height="54" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="false">
+    <defs>
+      <linearGradient id="tsGradB" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#27a3ff"/>
+        <stop offset="1" stop-color="#007BFF"/>
+      </linearGradient>
+    </defs>
+    <rect x="4" y="4" width="112" height="112" rx="18" fill="white" stroke="url(#tsGradB)" stroke-width="4"/>
+    <g transform="translate(18,18)" stroke="#007BFF" stroke-width="2.8" stroke-linecap="round" fill="none">
+      <path d="M16 22c-1-9 6-18 16-18 8 0 12 4 16 8 5-4 12-8 19-5 9 3 12 12 10 20-2 8-14 13-24 9-5-2-9-5-14-5-5 0-11 4-17 4-11 0-22-6-25-18z" fill="white" stroke-width="2"/>
+      <circle cx="18" cy="22" r="2.6" fill="#007BFF" stroke="none"/>
+      <circle cx="40" cy="12" r="2.6" fill="#007BFF" stroke="none"/>
+      <circle cx="68" cy="18" r="2.6" fill="#007BFF" stroke="none"/>
+      <circle cx="44" cy="44" r="2.6" fill="#007BFF" stroke="none"/>
+      <path d="M18 22 L40 22" stroke="#007BFF"/>
+      <path d="M40 22 L40 12" stroke="#007BFF"/>
+      <path d="M40 22 L68 18" stroke="#007BFF"/>
+      <path d="M40 22 L44 44" stroke="#007BFF"/>
+    </g>
+  </svg>
+
+  <!-- text block -->
+  <div style="line-height:1;">
+    <div class="ts-name ts-lg">TechStart Digital</div>
+    <div class="ts-slogan">Empowering Digital Skills</div>
+  </div>
+</a>
+  
+    
+        <header>
+            <nav>
+            <a href="index.html"><img src="" alt=""></a>
+               <nav>
+            <a href="index.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            
+        </nav>
+        </header>
+  <div class="slideshow-container">
+    <div class="slide active">
+      <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" alt="Digital Training">
+      <div class="caption">Empowering Digital Skills</div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Coding Class">
+      <div class="caption">Learn Modern Tech</div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1556761175-129418cb2dfe" alt="Computer Skills">
+      <div class="caption">Join Our Computer Classes</div>
+    </div>
+  </div>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let index = 0;
+
+    function changeSlide() {
+      slides[index].classList.remove('active');
+      index = (index + 1) % slides.length;
+      slides[index].classList.add('active');
+    }
+
+    setInterval(changeSlide, 4000); // change image every 4 seconds
+  </script>
+        <h2>TechStart Digital Classes</h2>
+        <section class="hero">
+        <h1>Unlock Your Digital Future</h1>
+        <p>
+            Welcome to <strong>TechStart Digital Classes</strong>-the place where beginners become confident computer users and future digital creators.Whether you want to improve your office skills , learn how to use the internet safely or explore coding we have a class for you.
+        </p>
+        <h3>Our popular programs</h3>
+        <ul>
+            <li> Computer Basics For beginners <i class="fas fa-desktop"></i></li>
+            <li> Microsoft Office (word, Excel, Powerpoint) <i class="fas fa-file-word"></i></li>
+            <li> Internet & Digital Literacy Skills <i class="fas fa-globe"></i></li>
+            <li> Graphics & Simple Design Tools <i class="fas fa-paint-brush"></i></li>
+            <li>Coding For Beginners <i class="fas fa-code"></i> </li>
+        </ul>
+        <p>
+
+            <strong>New Classes Starting Soon!</strong><br>
+            Don't miss out-<a href="contact.html">register now</a>to serve your seat.
+        </p>
+        <a href="about.html" class="btn" style="color: black;">Learn More</a>
+    </div>
+        </section>
+    <footer>
+        <p>@ 2025 TechStart Digital Classes . All rights reserved . Mombasa, Kenya</p>
+    </footer>
+    </body>
+</html>
